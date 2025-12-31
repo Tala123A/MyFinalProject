@@ -1,0 +1,14 @@
+.navbar-brand {
+  font-size: 1.5rem;
+}
+.nav-link {
+  margin-right: 0.5rem;
+}
+.icon-link i {
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.icon-link i:hover {
+  transform: scale(1.2);
+  color: #e8f5e9;
+}

@@ -1,0 +1,24 @@
+.page-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.page-card {
+  max-width: 500px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+/* Mint green buttons */
+.mint-btn {
+  background-color: #2eccb0 !important;
+  border: none !important;
+  color: white !important;
+  font-weight: bold;
+}
+
+.mint-btn:hover {
+  background-color: #27c3a5 !important;
+}

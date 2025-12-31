@@ -1,0 +1,46 @@
+/* Onboarding card styling */
+.onboarding-card {
+background-color: rgba(255, 255, 255, 0.95); /* semi-transparent white */
+border-radius: 15px;
+padding: 2rem;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* subtle shadow for depth */
+opacity: 0;
+transform: translateY(20px);
+animation: fadeInOnboarding 0.8s ease forwards;
+}
+
+@keyframes fadeInOnboarding {
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+/* Progress bar styling */
+.progress-bar {
+background-color: #3bd7a6 !important;
+transition: width 0.4s ease; /* smooth progress animation */
+}
+
+/* Mint button styling */
+.btn-mint {
+background-color: #3bd7a6 !important;
+border-color: #3bd7a6 !important;
+color: #fff !important;
+font-weight: 500;
+transition: background-color 0.3s, border-color 0.3s, transform 0.3s;
+opacity: 0;
+transform: translateY(10px);
+animation: fadeInOnboarding 0.8s ease forwards;
+animation-delay: 0.2s;
+animation-fill-mode: forwards;
+}
+
+.btn-mint:hover,
+.btn-mint:focus,
+.btn-mint:active {
+background-color: #2ac18a !important; /* darker mint on hover/focus */
+border-color: #2ac18a !important;
+color: #fff !important;
+transform: scale(1.05);
+}

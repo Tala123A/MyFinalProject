@@ -1,0 +1,39 @@
+.dashboard-container {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+color: #333;
+}
+
+.dashboard-card {
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard-card h5 {
+font-weight: 600;
+font-size: 1.2rem;
+margin-bottom: 10px;
+}
+
+.dashboard-card .mt-2 {
+font-size: 1rem;
+font-weight: 500;
+}
+
+.fade-in {
+opacity: 0;
+transform: translateY(15px);
+animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}

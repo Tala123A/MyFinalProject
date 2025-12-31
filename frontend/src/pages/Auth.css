@@ -1,0 +1,70 @@
+.auth-page {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.88);
+  
+}
+
+.mint-btn {
+  background-color: #62d2a2;
+  border: none;
+}
+
+.mint-btn:hover {
+  background-color: #4ebd8f;
+}
+
+.auth-link {
+  color: #62d2a2;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-link:hover {
+  color: #4ebd8f;
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Force green button */
+.mint-btn,
+.mint-btn.btn,
+button.mint-btn,
+.mint-btn.btn-primary {
+  background-color: #000000 !important;
+  border-color: #000000 !important;
+  color: white !important;
+}
+
+.mint-btn:hover {
+  background-color: #32cd32 !important;
+  border-color: #32cd32  !important;
+  color: white !important;
+}
+

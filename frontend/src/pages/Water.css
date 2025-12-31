@@ -1,0 +1,114 @@
+.water-container {
+background: linear-gradient(135deg, #b3f0d1, #c9ffe5);
+min-height: 100vh;
+padding: 20px;
+position: relative;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+color: #333;
+}
+
+.water-card {
+max-width: 500px;
+margin: 0 auto;
+padding: 20px;
+border-radius: 20px;
+background: #ffffffdd;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.water-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.chart-wrapper {
+width: 200px;
+height: 200px;
+margin: 0 auto;
+transition: transform 0.3s ease;
+}
+
+.chart-wrapper.bounce {
+transform: scale(1.1);
+}
+
+.water-buttons .black-btn,
+.custom-input .black-btn,
+.save-btn {
+background-color: black;
+color: white;
+border: none;
+transition: background-color 0.3s ease;
+}
+
+.water-buttons .black-btn:hover,
+.custom-input .black-btn:hover,
+.save-btn:hover {
+background-color: #0a6847;
+color: white;
+}
+
+.water-drop {
+position: absolute;
+top: -30px;
+width: 8px;
+height: 15px;
+background-color: #0a6847;
+border-radius: 50%;
+animation: drop 1s ease forwards;
+}
+
+@keyframes drop {
+0% { top: -30px; opacity: 1; }
+80% { opacity: 1; }
+100% { top: 400px; opacity: 0; }
+}
+
+.fade-in {
+opacity: 0;
+transform: translateY(15px);
+animation: fadeInWater 0.8s ease forwards;
+}
+
+@keyframes fadeInWater {
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+.history-list {
+max-width: 500px;
+margin: 0 auto;
+list-style: none;
+padding: 0;
+}
+
+.history-item {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: #ffffffcc;
+padding: 10px 15px;
+border-radius: 10px;
+margin-bottom: 8px;
+}
+
+.status.sufficient {
+color: green;
+font-weight: bold;
+}
+
+.status.insufficient {
+color: red;
+font-weight: bold;
+}
+
+.calendar-input {
+display: block;
+margin: 10px auto;
+padding: 5px;
+border-radius: 8px;
+border: 1px solid #ccc;
+}

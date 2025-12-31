@@ -1,0 +1,54 @@
+.activity-page {
+--mint: #3bd7a6;
+--mint-soft: #e6f9ef;
+--dark: #0b3b2f;
+--muted: #6b7280;
+font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+opacity: 0;
+transform: translateY(15px);
+animation: fadeInActivity 0.8s ease forwards;
+}
+
+@keyframes fadeInActivity {
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+.mint-card {
+border-radius: 12px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+background: #f9fffc;
+opacity: 0;
+transform: translateY(10px);
+animation: fadeInActivity 0.8s ease forwards;
+animation-delay: 0.2s;
+animation-fill-mode: forwards;
+}
+
+.weekly-chart {
+display: flex;
+align-items: flex-end;
+height: 60px;
+gap: 4px;
+}
+
+.bar-item {
+flex: 1;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: flex-end;
+font-size: 10px;
+}
+
+.bar {
+width: 100%;
+border-radius: 4px 4px 0 0;
+transition: 0.3s;
+}
+
+.bar-label {
+margin-top: 2px;
+}

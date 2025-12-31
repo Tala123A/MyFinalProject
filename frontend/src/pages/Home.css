@@ -1,0 +1,32 @@
+.hero-caption h1 {
+animation: fadeInDown 1s ease-in-out;
+}
+
+.hero-caption p {
+animation: fadeInUp 1s ease-in-out;
+}
+
+.feature-card:hover {
+transform: translateY(-10px);
+transition: all 0.3s ease-in-out;
+}
+
+.cta-button {
+transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cta-button:hover {
+transform: scale(1.05);
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Keyframes for fade animations */
+@keyframes fadeInDown {
+from { opacity: 0; transform: translateY(-20px); }
+to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+from { opacity: 0; transform: translateY(20px); }
+to { opacity: 1; transform: translateY(0); }
+}

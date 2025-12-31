@@ -1,0 +1,27 @@
+.fade-in-auth {
+opacity: 0;
+transform: translateY(15px);
+animation: fadeInAuth 0.5s ease forwards;
+}
+
+@keyframes fadeInAuth {
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+/* Mint button styling for modal */
+button.mint {
+background-color: #3bd7a6;
+border-color: #3bd7a6;
+color: #fff;
+font-weight: 500;
+transition: background-color 0.3s, border-color 0.3s, transform 0.3s;
+}
+
+button.mint:hover {
+background-color: #2ac18a;
+border-color: #2ac18a;
+transform: scale(1.03);
+}
